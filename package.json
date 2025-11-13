@@ -1,0 +1,33 @@
+{
+  "name": "backend-to-do-list",
+  "version": "1.0.0",
+  "description": "backend kitchen receipt",
+  "main": "index.js",
+  "author": "Jimenez Pablo German",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node index",
+    "dev": "node --env-file .env --watch index"
+  },
+  "keywords": [
+    "modules",
+    "kitchen receipt",
+    "backend",
+    "controllers",
+    "routes",
+    "mongoDB",
+    "middlewares"
+  ],
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "express-validator": "^7.3.0",
+    "jsonwebtoken": "^9.0.0",
+    "mongoose": "^7.0.3",
+    "morgan": "^1.10.1"
+  }
+}
